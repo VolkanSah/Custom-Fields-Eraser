@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Fields Eraser for WordPress</title>
+    <link rel="icon" type="image/x-icon" href="https://github.githubassets.com/favicons/favicon-dark.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        }
+        .github-btn {
+            transition: all 0.3s ease;
+        }
+        .github-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+        }
+        .feature-card {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-gray-100 min-h-screen">
+    <nav class="border-b border-gray-700 py-4">
+        <div class="container mx-auto px-4 md:px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="package" class="text-blue-400"></i>
+                <span class="text-xl font-bold">Custom Fields Eraser</span>
+            </div>
+            <div>
+                <a href="https://github.com/VolkanSah/Custom-Fields-Eraser" target="_blank" class="github-btn flex items-center space-x-2 bg-gray-800 hover:bg-gray-700 text-white px-4 py-2 rounded-md">
+                    <i data-feather="github"></i>
+                    <span>View on GitHub</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 md:px-6 py-12">
+        <section class="text-center mb-16" data-aos="fade-up">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Custom Fields Eraser</h1>
+            <h2 class="text-xl md:text-2xl text-blue-300 mb-8">Powerful WordPress plugin for managing custom fields</h2>
+            <div class="max-w-4xl mx-auto mb-12">
+                <img src="https://github.com/VolkanSah/Custom-Fields-Eraser/raw/main/assets/custom_field_manager.png" alt="Custom Fields Manager" class="rounded-lg shadow-2xl border border-gray-700 w-full">
+            </div>
+            <div class="flex justify-center space-x-4">
+                <a href="#features" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md">Features</a>
+                <a href="#installation" class="bg-gray-700 hover:bg-gray-600 text-white px-6 py-3 rounded-md">Get Started</a>
+            </div>
+        </section>
+
+        <section id="overview" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Overview</h2>
+            <p class="text-lg mb-6">
+                Custom Fields Eraser is a powerful tool for WordPress administrators to manage and clean up custom fields in the database. It adds a new "Custom Fields" menu item in the WordPress admin menu, allowing users to view and delete custom fields, excluding some internal fields like <code class="bg-gray-800 px-2 py-1 rounded">_edit_last</code> and <code class="bg-gray-800 px-2 py-1 rounded">_edit_lock</code>.
+            </p>
+            <div class="bg-gray-800 p-4 rounded-md border-l-4 border-yellow-400">
+                <p class="font-medium text-yellow-400 flex items-start">
+                    <i data-feather="alert-triangle" class="mr-2 mt-1"></i>
+                    <span>This plugin is designed for experienced administrators. The list of custom fields can be very long, and the initial load time might be significant depending on the number of custom fields.</span>
+                </p>
+            </div>
+        </section>
+
+        <section id="why-use" class="mb-16 bg-gray-800 p-8 rounded-lg" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 text-center">Why Use This Plugin</h2>
+            <p class="text-lg text-center max-w-3xl mx-auto">
+                Over time, as you install and test various plugins and themes, your WordPress database can become cluttered with numerous custom fields. These fields can bloat your database, impacting performance and making it difficult to manage your data. Custom Fields Eraser helps you identify and remove unnecessary custom fields, keeping your database clean and optimized.
+            </p>
+        </section>
+
+        <section id="features" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-8 border-b border-gray-700 pb-2">Features</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="feature-card bg-gray-800 p-6 rounded-lg">
+                    <div class="text-blue-400 mb-4">
+                        <i data-feather="database" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Custom Fields Management</h3>
+                    <p class="text-gray-300">View and delete custom fields from the WordPress database.</p>
+                </div>
+                <div class="feature-card bg-gray-800 p-6 rounded-lg">
+                    <div class="text-green-400 mb-4">
+                        <i data-feather="shield" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Permission Verification</h3>
+                    <p class="text-gray-300">Ensures that only users with manage_options capability can access the plugin's functionalities.</p>
+                </div>
+                <div class="feature-card bg-gray-800 p-6 rounded-lg">
+                    <div class="text-purple-400 mb-4">
+                        <i data-feather="filter" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Input Sanitization</h3>
+                    <p class="text-gray-300">Utilizes sanitize_text_field() to sanitize the $meta_key before it is used in SQL queries or displayed.</p>
+                </div>
+                <div class="feature-card bg-gray-800 p-6 rounded-lg">
+                    <div class="text-yellow-400 mb-4">
+                        <i data-feather="lock" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">WordPress Functions</h3>
+                    <p class="text-gray-300">Employs WordPress functions like $wpdb->get_results() and $wpdb->delete() to handle database interactions securely.</p>
+                </div>
+                <div class="feature-card bg-gray-800 p-6 rounded-lg">
+                    <div class="text-red-400 mb-4">
+                        <i data-feather="zap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">AJAX Security</h3>
+                    <p class="text-gray-300">Uses check_ajax_referer() to validate the security token (Nonce) for AJAX requests.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="installation" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Installation</h2>
+            <div class="bg-gray-900 p-6 rounded-lg mb-8">
+                <ol class="list-decimal list-inside space-y-4">
+                    <li>Download the plugin and upload it to the <code class="bg-gray-800 px-2 py-1 rounded">/wp-content/plugins/</code> directory.</li>
+                    <li>Activate the plugin through the 'Plugins' menu in WordPress.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="usage" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Usage</h2>
+            <div class="bg-gray-900 p-6 rounded-lg">
+                <ol class="list-decimal list-inside space-y-4">
+                    <li>After activation, navigate to the "Custom Fields" menu item in the WordPress admin menu.</li>
+                    <li>The plugin will display a list of all custom fields in the database.</li>
+                    <li>For each custom field, you will find a "Delete" button that allows you to remove the custom field from the database.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="security" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Security Features</h2>
+            <div class="space-y-6">
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3 text-green-400">Permission Verification</h3>
+                    <p class="text-gray-300">Functions such as custom_fields_manager_menu(), load_custom_fields_callback(), and delete_custom_field_callback() check if the user has the required manage_options capability before execution.</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3 text-purple-400">Sanitization of Inputs</h3>
+                    <p class="text-gray-300">The function sanitize_text_field() is used to clean the $meta_key before using it in SQL queries or displaying it.</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3 text-yellow-400">WordPress Functions</h3>
+                    <p class="text-gray-300">Instead of direct database access, WordPress functions like $wpdb->get_results() and $wpdb->delete() are used, which inherently apply security measures such as escaping and query preparation.</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3 text-red-400">AJAX Security Measures</h3>
+                    <p class="text-gray-300">AJAX functions use check_ajax_referer() to verify the validity of the security token (Nonce) before execution.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="notes" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Notes</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <ul class="list-disc list-inside space-y-2">
+                    <li>This plugin is intended for experienced WordPress administrators.</li>
+                    <li>The list of custom fields can be extensive, leading to longer load times on the first call.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contributing" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Contributing</h2>
+            <div class="bg-gray-900 p-6 rounded-lg">
+                <ol class="list-decimal list-inside space-y-4">
+                    <li>Fork the repository.</li>
+                    <li>Create a new branch (<code class="bg-gray-800 px-2 py-1 rounded">git checkout -b feature-branch</code>).</li>
+                    <li>Commit your changes (<code class="bg-gray-800 px-2 py-1 rounded">git commit -am 'Add some feature'</code>).</li>
+                    <li>Push to the branch (<code class="bg-gray-800 px-2 py-1 rounded">git push origin feature-branch</code>).</li>
+                    <li>Create a new Pull Request.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="license" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">License</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <p class="text-lg">This plugin is licensed under the <a href="https://github.com/VolkanSah/Custom-Fields-Eraser/blob/main/LICENSE" class="text-blue-400 hover:underline">GPLv3 or later</a>.</p>
+            </div>
+        </section>
+
+        <section id="support" class="mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-6 border-b border-gray-700 pb-2">Support</h2>
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <p class="mb-4">For support and feature requests, please open an issue on the <a href="https://github.com/VolkanSah/Custom-Fields-Eraser/issues" class="text-blue-400 hover:underline">GitHub repository</a>.</p>
+                <p class="mb-4">If you appreciate my work, please consider <a href="https://github.com/sponsors/volkansah" class="text-blue-400 hover:underline">becoming a 'Sponsor'</a>, giving a <i data-feather="star" class="inline w-4 h-4 text-yellow-400"></i> to my projects, or following me.</p>
+                <div class="mt-6">
+                    <h3 class="text-xl font-bold mb-3">Credits</h3>
+                    <a href="https://github.com/volkansah" class="text-blue-400 hover:underline flex items-center">
+                        <i data-feather="github" class="mr-2"></i> VolkanSah on Github
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-gray-700 py-8">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <p>© 2012-2025 Custom Fields Eraser. All rights reserved.</p>
+            <div class="flex justify-center mt-4 space-x-4">
+                <a href="https://github.com/VolkanSah/Custom-Fields-Eraser" target="_blank" class="text-gray-400 hover:text-white">
+                    <i data-feather="github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
