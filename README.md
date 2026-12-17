@@ -1,5 +1,5 @@
 # Custom-Fields-Eraser (Manager) for WordPress
-###### Checked 27.05-2025
+###### Tested today ( 17.12.2026) still works 😃
 
 ![Custums Fields Manager](assets/custom_field_manager.png)
 
